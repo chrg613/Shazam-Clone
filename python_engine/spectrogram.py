@@ -1,4 +1,4 @@
-import librosa
+import librpython builddb.pyosa
 import numpy as np
 
 def create_spectrogram(y):
